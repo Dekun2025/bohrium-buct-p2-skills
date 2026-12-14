@@ -1,0 +1,13 @@
+site,indicator,reading,unit,flag
+01,A,0,g,OK
+02,A,NA,g,OK
+03,A,<0.02,g,OK
+04,A,900,mg,BAD
+05,A,1200,mg,OK
+05,A,1.2,g,OK
+06,A,1,g,OK
+06,A,2,g,OK
+07,A,2,oz,OK
+08,A,3.1,g,OK
+09,A,ND,g,OK
+10,A,0.00000000000000000001234567890123456789,g,OK

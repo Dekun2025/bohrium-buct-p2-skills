@@ -1,0 +1,15 @@
+{
+  "source": "examples/README.md §1",
+  "key": ["site", "indicator"],
+  "metric": "indicator", "value": "reading", "unit": "unit", "qc": "flag",
+  "encoding": "utf-8-sig", "delimiter": ",", "collapse": true, "trim": false,
+  "metrics": {
+    "A": {
+      "ref": "examples/README.md §2",
+      "target": "g", "factors": {"g": "1", "mg": "0.001"},
+      "min": "0", "max": "3", "limits": true,
+      "tokens": {"": "missing", "NA": "missing", "ND": "nd", "ERR": "invalid"},
+      "flags": {"OK": "pass", "BAD": "invalid", "?": "review"}
+    }
+  }
+}
