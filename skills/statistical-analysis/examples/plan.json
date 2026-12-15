@@ -1,0 +1,8 @@
+{
+  "file":"data.txt","design":"paired","id":"id","group":"phase","levels":["前","后"],
+  "y":"mm","unit":"mm","observation":"试片","independent_units":true,
+  "question":"同一试片后减前的平均厚度变化是多少？",
+  "basis":"task.md 指定按试片配对、差值近似正态、导出重行去重。",
+  "deduplicate":true,"method":"parametric",
+  "map":{"estimate":["statistics","contrasts",0,"effect"],"analysis":["statistics"],"evidence":["sources"]}
+}
