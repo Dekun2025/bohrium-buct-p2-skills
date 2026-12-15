@@ -1,0 +1,13 @@
+Night cooling on a test roof
+Question
+Does a white tile cool faster than a grey tile after sunset? A previous study reported 6 °C of cooling on a coastal roof. Its site differs from ours.
+Methods
+We placed two tiles side by side on one inland roof on one clear night. Contact probes recorded surface temperature at sunset and one hour later. Figure 1 is a schematic of probe placement.
+Results
+Table 1. Surface temperature (°C)
+Tile   Sunset   After one hour
+White  28       24
+Grey   29       27
+The white tile cooled by 4 °C and the grey tile by 2 °C. No replicate measurements were taken.
+Discussion
+The white tile cooled more during this hour. Starting temperatures differed. One roof and one night cannot establish a general effect of colour. We did not measure building energy use.
