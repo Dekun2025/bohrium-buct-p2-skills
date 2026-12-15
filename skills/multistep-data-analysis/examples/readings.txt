@@ -1,0 +1,10 @@
+batch,sec
+A,10
+B,0
+A,14
+A,10
+B,NA
+B,20
+A,130
+B,err
+B,10

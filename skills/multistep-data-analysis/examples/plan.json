@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "source": "readings.txt",
+  "question": "How does cooling time vary by batch?",
+  "basis": "task.md line 1: logger retries excluded, valid duration 0 to 120 s.",
+  "value": "sec",
+  "unit": "s",
+  "group": "batch",
+  "bounds": [
+    0,
+    120
+  ],
+  "duplicates": "drop_exact",
+  "bind": {
+    "summary": "main_result"
+  }
+}

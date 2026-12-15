@@ -1,0 +1,1 @@
+Compare observed cooling time by batch. Dictionary: batch = nominal batch, sec = seconds in [0,120]. NA means missing. Exact duplicate records are logger retries. Preserve source row numbers and show observed ranges.

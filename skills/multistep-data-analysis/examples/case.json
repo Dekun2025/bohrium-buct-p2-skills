@@ -1,0 +1,13 @@
+{
+  "case_id": "pilot-heat",
+  "output_contract": [
+    "summary",
+    "cleaned",
+    "chart",
+    "report",
+    "sources",
+    "changes",
+    "status",
+    "uncertainty"
+  ]
+}
