@@ -3,7 +3,6 @@ import argparse
 import hashlib
 import io
 import json
-import re
 import shutil
 import subprocess
 import tempfile
@@ -112,6 +111,13 @@ def visual(slide, target, spec, obj, root, row):
             data.add_series(label,values)
         chart = slide.shapes.add_chart(getattr(XL_CHART_TYPE,spec["kind"]),x,y,w,h,data).chart
         chart.has_legend = len(spec["series"])>1
+        if spec["kind"].startswith(("COLUMN_", "BAR_")):
+            values = [v for series in spec["series"].values() for v in series if v is not None]
+            if min(values) >= 0:
+                chart.value_axis.minimum_scale = 0
+            elif max(values) <= 0:
+                chart.value_axis.maximum_scale = 0
+            row["changes"].append("Include zero on bar value axis")
         row["chart_data"] = spec
     else:
         if obj is not None:
@@ -240,6 +246,7 @@ def build(root, plan, out, rows):
     audit = inventory(final)
     for row,s in zip(rows,audit["slides"],strict=True):
         row["inheritance"] = {k:s[k] for k in ("layout","master","theme","theme_hash")}
+        row["theme_latin"] = [v for v in s["fonts"] if v][:1]
         rects = []
         for shape in s["objects"]:
             x,y,w,h = shape["box_emu"]
@@ -286,6 +293,10 @@ def render(out,rows,engine):
             row["pdf"] = dict(fonts=sorted({s["font"] for s in spans}),
                 sizes=sorted({round(s["size"],1) for s in spans}),images=len(page.get_image_info()),
                 preview=f"page-{i}.png")
+            if row.get("theme_latin") and any(c.isascii() and c.isalpha() for c in row.get("title","")):
+                requested = compact(row["theme_latin"][0]).lower()
+                if not any(requested in compact(f).lower() for f in row["pdf"]["fonts"]):
+                    row["warnings"].append("Check theme heading font against PDF: "+requested)
             if any(c in text for c in ("�","□","\x00")):
                 row["warnings"].append("Inspect possible missing glyphs")
             # Match rendered lines of each field to its source slot, in points.
