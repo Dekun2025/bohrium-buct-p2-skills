@@ -1,0 +1,6 @@
+{
+  "source": "data.txt", "kind": "mean",
+  "x": "处理", "y": "浓度", "xlabel": "处理组",
+  "ylabel": "浓度 (mg/L)", "title": "处理后浓度",
+  "citation": "Synthetic teaching data"
+}
