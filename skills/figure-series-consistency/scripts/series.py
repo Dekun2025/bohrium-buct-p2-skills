@@ -62,6 +62,7 @@ def apply(raw, spec, cfg):
     for k in sorted(slots):
         e = ids[k]
         key = spec["slots"][k]
+        require(e.get("data-key") == key, f"incorrect object or stage at {k}")
         a = cfg["mapping"][key]
         asset = cfg["assets"][a["asset"]]
         require(a["object"] and a["stage"] and asset["source"] and asset["permission"]
@@ -74,11 +75,15 @@ def apply(raw, spec, cfg):
         for shape, attrs in asset["parts"]:
             require(shape in SHAPES and attrs.keys() <= GEOM | PAINT, "invalid icon")
             ET.SubElement(e, tag(shape), attrs)
+    styled = set()
     for role, targets in spec["styles"].items():
         paint = cfg["styles"][role]
         require(paint and paint.keys() <= PAINT, "style changes geometry")
         for k in targets:
             require(k not in slots, "style icon via its master")
+            require(k not in styled and ids[k].tag in {tag(t) for t in SHAPES | {"text", "tspan"}},
+                    "duplicate style or unsupported style target")
+            styled.add(k)
             ids[k].attrib.update(paint)
     clean(root)
     output = ET.tostring(root, encoding="utf-8", xml_declaration=True)

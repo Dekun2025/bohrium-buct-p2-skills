@@ -2,9 +2,9 @@
 
 Python 3.10+ 标准库可用 `python scripts/series.py plan.json build --svg-only`。默认另需 requirements.txt 中的 resvg-py（本地 0.5.0），若未安装也可用已有 CairoSVG 与系统 Cairo。资源受限时只导出 SVG，再用案例提供的渲染器生成 PNG。不要在运行环境盲装软件。目标目录必须不存在，错误退出后的残留目录不能交付。
 
-以下片段只说明中间格式，不规定平台字段。先将可信副本整理为自包含 SVG，展开 use、CSS、缩放和继承冲突。用唯一 id 标记待改的 text、path 等；每个图标槽保留原 transform，内部只放可整体替换的基本形状。标签、锚点、箭头、连线和锁区均放在槽外。例如：
+以下片段只说明中间格式，不规定平台字段。先将可信副本整理为自包含 SVG，展开 use、CSS、缩放和继承冲突。用唯一 id 标记待改的 text、path 等；先按原稿独立填写 data-key 作为对象阶段校验，再按案例填计划。每个图标槽保留原 transform，内部只放可整体替换的基本形状。标签、锚点、箭头、连线和锁区均放在槽外。例如：
 
-    <g id="p1" data-slot="icon" transform="translate(80 60)"><circle r="9"/></g>
+    <g id="p1" data-slot="icon" data-key="A.start" transform="translate(80 60)"><circle r="9"/></g>
     <text id="t1" x="80" y="100" text-anchor="middle">A</text>
 
 series.json 示例，实际按许可填写，数值属性用字符串，图标坐标相对槽原点。每个键指向一件资产，可多键共享同一资产。allowed 是经审核的对象阶段键，许可如另限特定图或实例须在建表时拆键并人工核对。
