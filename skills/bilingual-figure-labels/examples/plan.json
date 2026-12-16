@@ -1,0 +1,13 @@
+{
+  "original":"original.png", "clean":"clean.png", "background_source":"replace with actual edit record",
+  "order":["zh","en"], "min":16, "max":24, "pad":5,
+  "protect":[[0,0,400,90]],
+  "labels":[{
+    "id":"L1", "object":"left node", "old":"Sampl", "source":"approved table row 1",
+    "erase":[50,120,145,150], "zone":[10,100,190,215],
+    "align":"center", "valign":"top", "color":"#21364a",
+    "text":{"zh":"样品温度","en":"Sample temperature"},
+    "cuts":{"en":[7]},
+    "fonts":{"zh":{"path":"cjk.ttc","index":0},"en":{"path":"latin.ttf"}}
+  }]
+}
