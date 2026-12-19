@@ -1,0 +1,171 @@
+{
+  "count": 4,
+  "seconds": 180,
+  "audience": "First-year architecture students",
+  "changes": [
+    "Use a shared grid and a native table"
+  ],
+  "uncertainty": [
+    "Single unreplicated evening"
+  ],
+  "slides": [
+    {
+      "layout": 0,
+      "title": "How quickly do roof tiles cool?",
+      "body": "White and grey tiles on one roof",
+      "notes": "Ask which surface might cool faster. We will follow the temperature change on each tile.",
+      "evidence": [
+        {
+          "page": 1,
+          "section": "Question",
+          "quote": "Does a white tile cool faster than a grey tile after sunset?",
+          "uncertainty": "Question only",
+          "locator": "-",
+          "unit": "n/a",
+          "kind": "original",
+          "method": "Paired surface readings"
+        },
+        {
+          "page": 2,
+          "section": "Methods",
+          "quote": "We placed two tiles side by side on one inland roof on one clear night.",
+          "uncertainty": "Single site",
+          "locator": "-",
+          "unit": "n/a",
+          "kind": "original",
+          "method": "Paired surface readings"
+        }
+      ],
+      "seconds": 45,
+      "mode": "cover"
+    },
+    {
+      "layout": 1,
+      "title": "Surface readings spanned one hour",
+      "body": "The tiles sat side by side on one roof.\nContact probes measured each surface at sunset and again an hour later.",
+      "notes": "Distinguish surface temperature from indoor air temperature. Compare each tile with its own reading at sunset.",
+      "evidence": [
+        {
+          "page": 2,
+          "section": "Methods",
+          "quote": "We placed two tiles side by side on one inland roof on one clear night. Contact probes recorded surface temperature at sunset and one hour later.",
+          "uncertainty": "Single night",
+          "locator": "-",
+          "unit": "n/a",
+          "kind": "original",
+          "method": "Paired surface readings"
+        }
+      ],
+      "seconds": 45,
+      "labels": [
+        "Setting",
+        "Measurement"
+      ],
+      "short_title": "One hour of measurements"
+    },
+    {
+      "layout": 3,
+      "title": "The white tile cooled more",
+      "body": "The white tile cooled by 4 °C.\nThe grey tile cooled by 2 °C.\nEach tile had one trial.",
+      "notes": "Read each row from sunset to the end of the hour. The tiles began at different temperatures.",
+      "evidence": [
+        {
+          "page": 3,
+          "section": "Results",
+          "quote": "Table 1. Surface temperature (°C) Tile Sunset After one hour White 28 24 Grey 29 27 The white tile cooled by 4 °C and the grey tile by 2 °C. No replicate measurements were taken.",
+          "uncertainty": "No replicates",
+          "locator": "Table 1",
+          "unit": "°C",
+          "kind": "original",
+          "method": "Paired surface readings"
+        }
+      ],
+      "seconds": 45,
+      "table_idx": 2,
+      "table": [
+        [
+          "Tile",
+          "Sunset (°C)",
+          "Later (°C)"
+        ],
+        [
+          "White",
+          "28",
+          "24"
+        ],
+        [
+          "Grey",
+          "29",
+          "27"
+        ]
+      ],
+      "table_rows_in_source": true,
+      "check_units": [
+        "°C",
+        "°F"
+      ],
+      "columns": [
+        1.4,
+        1,
+        1
+      ],
+      "caption": "Table 1    Surface temperature at sunset and one hour later.",
+      "facts": [
+        {
+          "e": 0,
+          "field": "body",
+          "object": "surface cooling",
+          "group": "white",
+          "window": "one hour after sunset",
+          "direction": "decrease",
+          "unit": "°C",
+          "value": "4",
+          "raw": "4",
+          "anchor": "white tile cooled by 4 °C",
+          "kind": "original",
+          "span": "The white tile cooled by 4 °C."
+        },
+        {
+          "e": 0,
+          "field": "body",
+          "object": "surface cooling",
+          "group": "grey",
+          "window": "one hour after sunset",
+          "direction": "decrease",
+          "unit": "°C",
+          "value": "2",
+          "raw": "2",
+          "anchor": "grey tile by 2 °C",
+          "kind": "original",
+          "span": "The grey tile cooled by 2 °C."
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "title": "One night leaves the cause open",
+      "body": "The tiles started at different temperatures.\nThis comparison cannot isolate the effect of colour or establish energy savings.",
+      "notes": "Return to the opening question. More cooling during this hour tells us little about other roofs or seasons.",
+      "evidence": [
+        {
+          "page": 4,
+          "section": "Discussion",
+          "quote": "The white tile cooled more during this hour. Starting temperatures differed. One roof and one night cannot establish a general effect of colour. We did not measure building energy use.",
+          "uncertainty": "Energy use unmeasured",
+          "locator": "-",
+          "unit": "n/a",
+          "kind": "original",
+          "method": "Paired surface readings"
+        }
+      ],
+      "seconds": 45,
+      "labels": [
+        "Baseline",
+        "Limitation"
+      ]
+    }
+  ],
+  "grid": {
+    "author": "Roof study"
+  }
+}
